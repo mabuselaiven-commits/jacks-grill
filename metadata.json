@@ -1,0 +1,6 @@
+{
+  "name": "Jack's Grill",
+  "description": "Premium full-stack website and administrative portal for Jack's Grill South African fast-food restaurant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
